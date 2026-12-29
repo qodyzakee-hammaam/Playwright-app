@@ -34,3 +34,7 @@ Jika ada OTP, captcha, login Google, atau form bertahap:
 - Link logout/hapus dilewati. Tetap gunakan akun uji, bukan akun admin asli.
 - `AUTO_REGISTER` membuat akun sungguhan di website tujuan; pakai hanya pada
   website milik sendiri atau yang Anda diizinkan.
+  
+##
+
+  <!-- YOLO achievement test -->
